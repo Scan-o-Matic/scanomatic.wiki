@@ -25,13 +25,14 @@ Typically, this will be caused by the grayscale too.
 ### Test
 
 In ipython:
-
-    import scanomatic.io.project_log as pl
-    from matplotlib import pyplot as plt
-    import numpy as np
-    D = [i['grayscale_values'] for i in pl.get_image_entries("/path/to/your.1_pass.analysis")]
-    plt.imshow(np.asarray(D).T)
-    plt.show()
+```python
+import scanomatic.io.project_log as pl
+from matplotlib import pyplot as plt
+import numpy as np
+D = [i['grayscale_values'] for i in pl.get_image_entries("/path/to/your.1_pass.analysis")]
+plt.imshow(np.asarray(D).T)
+plt.show()
+```
 
 The displaying image should be red at top and blue at bottom and homogenously so along the x-axis.
 
@@ -84,10 +85,10 @@ for n in NPS:
     array_masked = np.ma.masked_array(array, np.isnan(array))
     mean = np.mean(array_masked)
     if mean > 10000000: # Replace 10000000 with cutoff value
-	os.rename(n, ("_BAD" + n))
+        os.rename(n, ("_BAD" + n))
 ```
 
 If there are too many peaks or that they interfere with the extraction of phenotypes, you could instead copy the grayscale from a picture that has a good grayscale. You should verify first that your grayscale is relatively stable. To copy the grayscale from one image to all of the other images, run this [script](https://github.com/StenbergSimon/scripts/blob/master/patch_grayscale.py).
 
-Make sure that the grayscale is supplied like this: "'grayscale_values': [230.0, 206.0, 193.0, 177.0, 164.0, 151.0, 136.0, 126.0, 114.0, 103.0, 93.0, 83.0, 74.0, 65.0, 56.0, 49.0, 43.0, 35.0, 29.0, 25.0, 21.0, 19.0, 16.0]" within quotes!
+Make sure that the grayscale is supplied like this: `"'grayscale_values': [230.0, 206.0, 193.0, 177.0, 164.0, 151.0, 136.0, 126.0, 114.0, 103.0, 93.0, 83.0, 74.0, 65.0, 56.0, 49.0, 43.0, 35.0, 29.0, 25.0, 21.0, 19.0, 16.0]"` within quotes!
 Input should be the first.pass analysis file, and with the new pass.analysis file you need to rerun the subsequent analysis steps ( run analysis -> convert -> extract features)
