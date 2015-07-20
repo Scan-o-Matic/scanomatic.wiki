@@ -36,6 +36,7 @@ If it is more practical a plate's information can be split up over four sheets a
 ## Minimal example
 
 *Sheet 1:*
+
     1	Strain
     2	A1
     3	A2
@@ -45,6 +46,7 @@ If it is more practical a plate's information can be split up over four sheets a
     ...
 
 *Sheet 2:*
+
     1	Strain
     2	B1
     3	B2
@@ -54,6 +56,7 @@ If it is more practical a plate's information can be split up over four sheets a
     ...
 
 *Sheet 3:*
+
     1	Strain
     2	C1
     3	C2
@@ -63,6 +66,7 @@ If it is more practical a plate's information can be split up over four sheets a
     ...
 
 *Sheet 4:*
+
     1	Strain
     2	D1
     3	D2
@@ -74,6 +78,7 @@ If it is more practical a plate's information can be split up over four sheets a
 Would equal having a single sheet for a 1536 plate looking as follows:
 
 *Sheet Combined:*
+
     1	Strain
     2	A1
     3	B1
