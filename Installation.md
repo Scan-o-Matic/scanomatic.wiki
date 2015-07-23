@@ -1,0 +1,30 @@
+Scan-o-Matic is written as a python-package. It also contains several scripts and a data-folder. The package and the scripts will be installed in accordance with where your operating system installs python-files. The location may also vary if installed globally or for one user.
+
+The recommended way to install Scan-o-Matic is to run
+
+`python setup.py install --user`
+
+If *installing* the old UI, it is not really installed, but launched directly from distribution folder.
+
+## Dependencies
+
+If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get install python-pip`), you can install all required packages with:
+
+`sudo pip install numpy, scipy, pandas, matplotlib, flask, enum34, PIL, odfpy, sh, nmap, scikit-image, uuid, setproctitle, psutil`
+
+### Old UI specific dependencies
+
+`flask` and `enum34` can be omitted from above list, but add `gtk2, gobject, cairo`
+## Scripts
+
+Depending your OS and how Scan-o-Matic was installed, you may have to append your `$PATH` for easy access to the executable scripts. This typically happens when installing for one user. The end of the installation script prompts guidance for how to fix this issue.
+
+All executable Scan-o-Matic scripts starts with `scan-o-matic`.
+
+To start the UI (which will start the server) run `scan-o-matic`.
+
+## Installed data
+
+The data-payload will be copied to `$HOME/.scan-o-matic/`. It consists of the UI-server files, settings, fixtures and global log-files.
+
+Scan-o-Matic attempts at producing human readable files, so feel free to look around.
