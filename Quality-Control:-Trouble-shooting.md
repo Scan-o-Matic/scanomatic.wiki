@@ -14,7 +14,7 @@ If it shows zeros, then this is your problem.
 ### Solution
 
 1. Recalibrate the fixture and rerun analysis
-2. Inspect image if there may be reasons why the grayscale wasn't correctly detectd.
+2. Inspect image if there may be reasons why the grayscale wasn't correctly detected.
  * Scratches etc -> Replace grayscale on fixture and rerun experiment
  * Bent/Not straight -> Fix placement on fixture and rerun experiment.
 
