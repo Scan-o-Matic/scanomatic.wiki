@@ -1,10 +1,12 @@
 Scan-o-Matic is written as a python-package. It also contains several scripts and a data-folder. The package and the scripts will be installed in accordance with where your operating system installs python-files. The location may also vary if installed globally or for one user.
 
+The first step is to clone or download a copy of the `master` branch of the scanomatic [repository](https://github.com/local-minimum/scanomatic)
+
+Then `cd` into the unpacked/cloned directory of Scan-o-matic.
+
 The recommended way to install Scan-o-Matic is to run
 
 `python setup.py install --user`
-
-If *installing* the old UI, it is not really installed, but launched directly from distribution folder.
 
 ## Dependencies
 
