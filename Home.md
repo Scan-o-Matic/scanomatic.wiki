@@ -2,7 +2,7 @@
 
 * [[Installation of current version|Installation]]
 * [[Installition of release version|Installation-release]]
-* [[Installing old version of Scan-o-Matic for Quality Control tasks|Installation-old]]
+* [[Installing old version of Scan-o-Matic (e.g. for Quality Control tasks)|Installation-old]]
 
 # Information while using Scan-o-Matic
 
