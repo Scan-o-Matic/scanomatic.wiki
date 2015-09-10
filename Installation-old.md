@@ -11,12 +11,11 @@ The older versions of Scan-o-matic are not installed as python packages, but rat
 
 ## Dependencies
 
-On a debian based system (such as Ubuntu), the following will install the required packages:
+On Ubuntu 14.04, the following will install the required packages for using the QC-version:
 
-*The list is currently incomplete so please add the dependencies needed*
+`sudo apt-get install python-numpy python-matplotlib python-scipy python-skimage python-gobject python-cairo python-gtk2 python-imaging nmap python-nmap python-odf python-psutil python-pandas python-pip`
 
-`sudo apt-get install python-numpy python-matplotlib python-scipy python-pygtk2 python-imaging nmap python-nmap`
-
+`sudo pip install sh`
 
 # Starting the interface
 
