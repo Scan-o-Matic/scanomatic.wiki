@@ -14,6 +14,12 @@ If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get
 
 `sudo pip install numpy, scipy, pandas, matplotlib, flask, enum34, PIL, odfpy, sh, nmap, scikit-image, uuid, setproctitle, psutil`
 
+### Emailing problems
+
+For mailing capabilities, an smpt server needs to accessible. This can either be done by giving Scan-o-Matic credentials to an account at your university given that it allows SMTP with or without TLS. The alternative route is to install `sendmail` on the Scan-o-Matic computer and have it send out e-mails from a fake adress.
+
+In the latter case, mails will be sent from `no-reply@[computername].scanomatic`. These may end up in junk folders, so use the settings to send a test mail (*to be implemented*).
+
 ### Old UI specific dependencies
 
 `flask` and `enum34` can be omitted from above list, but add `gtk2, gobject, cairo`
