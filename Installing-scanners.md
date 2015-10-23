@@ -31,7 +31,7 @@ If you got such output SANE is now working.
 
 If it doesn't try `sudo scanimage -L` and see if that works
 
-## Only `sudo scanimage -L` works
+### Only `sudo scanimage -L` works
 
 You need to add a udev rule
 
@@ -54,16 +54,56 @@ ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="0151", ENV{libsane_matched}="yes"
 
 Save and exit. You need to shut down and restart the scanner (and potentially reboot the computer). Then try `scanimage -L` again.
 
-## `scanimage` wont list the scanner no matter what I do.
+### `scanimage` wont list the scanner no matter what I do.
 
 Try updating to the most recent version of SANE following [the instruction about compiling SANE from source](https://help.ubuntu.com/community/CompileSaneFromSource). You only need the `epson2` back-end for the purpose of Scan-o-Matic.
 
 You might still need to fix the udev-rules according the the previous instructions once installed.
 
 
-# Configuring Scan-o-Matic
+## Configuring Scan-o-Matic
 
 
 Scan-o-Matic will by default assume all scanner to be Epson V700.
 
 *Instructions on how to configure Scan-o-Matic for different scanner models comming soon*
+
+## Hacking EU-scanners
+
+Due to regulations in some parts of the world, electronic appliances won't boot to ready-mode when given power. Since Scan-o-Matic actively manages the power and relies on the scanner being accessible right after given power, this needs to be fixed.
+
+### Diagnostics
+
+To see if you need hacking the scanner, plug in the scanner and see if the light right above the power button is lit right away _without_ having to press the power-button.
+
+### Hacking
+
+*NOTE that these are only instructions how we fixed our scanners. You must make sure you follow laws and have appropriate qualifications to perform the following steps*
+
+*Take customary safety measures such as anti-static bracelets.*
+
+![Preparations](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/01_preparations.jpg)
+
+Remove all connections (Power, USB, Lid cable).
+ 
+![Remove Lid](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/02_remove_lid.jpg)
+
+Remove the lid completely and carefully and put it to the side.
+
+![Expose Screws](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/03_expose_screws.jpg)
+
+Expose the screws that hold the cover of the unit (4 screws), with some small pointed thing like a pin.
+
+![Unscrew](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/04_unscrew.jpg)
+
+Unscrew the screws.
+
+![Bend loose cover](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/05_bend_loose.jpg)
+
+Carefully take a flat screw driver and bend loose the cover.
+
+![Insert wedge](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/06_insert_wedge.jpg)
+
+Construct a suitable wedge (we used some paper and tape) and insert it as shown between the plastic outer part of the power button and the inner part of the button. The effect being that the power button according to the scanner is always pushed in.
+
+Afterwards put the lid back on, screw tight the four screws and attach the plastic covers. Place the top part of the scanner in its appropriate position and then connect the scanner again to power etc.
