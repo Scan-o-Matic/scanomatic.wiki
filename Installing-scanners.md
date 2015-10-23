@@ -104,6 +104,6 @@ Carefully take a flat screw driver and bend loose the cover.
 
 ![Insert wedge](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/06_insert_wedge.jpg)
 
-Construct a suitable wedge (we used some paper and tape) and insert it as shown between the plastic outer part of the power button and the inner part of the button. The effect being that the power button according to the scanner is always pushed in.
+Construct a suitable wedge (we used some paper and tape) and insert it as shown between the plastic outer part of the power button and the inner part of the button. _Make sure the wedge doesn't extend further than the original button did._ The effect being that the power button according to the scanner is always pushed in.
 
 Afterwards put the lid back on, screw tight the four screws and attach the plastic covers. Place the top part of the scanner in its appropriate position and then connect the scanner again to power etc.
