@@ -22,7 +22,9 @@ Second try:
 
 Which should output something like:
 
-```device `epson2:libusb:001:003' is a Epson GT-X980 flatbed scanner```
+```
+device `epson2:libusb:001:003' is a Epson GT-X980 flatbed scanner
+```
 
 Again details may vary depending on what model of scanner you use and what usb it got assigned to.
 If you got such output SANE is now working.
@@ -37,14 +39,18 @@ You need to add a udev rule
 
 Find the lines that say:
 
-```# Epson V700 | Epson V750 | Epson GT-X900                                                             
+```
+# Epson V700 | Epson V750 | Epson GT-X900                                                             
 # Epson Perfection V700 Photo | Epson Perfection V750 Photo                                           
-ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="012c", ENV{libsane_matched}="yes"```
+ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="012c", ENV{libsane_matched}="yes"
+```
 
 And after that add
 
-```# Epson V800 | GT-X980                                                                                
-ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="0151", ENV{libsane_matched}="yes"```
+```
+# Epson V800 | GT-X980                                                                                
+ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="0151", ENV{libsane_matched}="yes"
+```
 
 Save and exit. You need to shut down and restart the scanner (and potentially reboot the computer). Then try `scanimage -L` again.
 
@@ -60,4 +66,4 @@ You might still need to fix the udev-rules according the the previous instructio
 
 Scan-o-Matic will by default assume all scanner to be Epson V700.
 
-*Instructions on how to conf for different scanner models comming soon*
+*Instructions on how to configure Scan-o-Matic for different scanner models comming soon*
