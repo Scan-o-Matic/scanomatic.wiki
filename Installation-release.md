@@ -1,4 +1,4 @@
-Download the [release](https://github.com/local-minimum/scanomatic/releases) of your preference. We strongly suggest you get the newest version.
+Download the [release](https://github.com/local-minimum/scanomatic/releases) of your preference. We strongly suggest you get the [newest release](https://github.com/local-minimum/scanomatic/releases/latest).
 
 Then `cd` into the unpacked/cloned directory of Scan-o-matic.
 
