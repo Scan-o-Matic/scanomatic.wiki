@@ -2,7 +2,7 @@ Scan-o-Matic uses SANE to perform the actual scans. Have your scanner connected 
 
 # Default installation of SANE
 
-First try to install sane using the [default installation](https://help.ubuntu.com/community/sane), the first step only needed.
+First try to install sane using the [default installation](https://help.ubuntu.com/community/sane), the first step of the instructions only needed. If you are having issues getting everything to work you should consider compiling the [latest version of SANE](https://help.ubuntu.com/community/CompileSaneFromSource). Note that if you only use Epson V700 and V800 scanners with the computer you can limit the back-ends to 'epson2' to save time (see relevant part of instructions).
 
 ## Verify that scanner works
 
