@@ -12,7 +12,7 @@ The recommended way to install Scan-o-Matic is to run
 
 If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get install python-pip`), you can install all required packages with *(Depending of your system, it might be possible to skip installing as `sudo`)*:
 
-`sudo pip install numpy, scipy, pandas, matplotlib, flask, enum34, pillow, odfpy, sh, nmap, scikit-image, uuid, setproctitle, psutil`
+`sudo pip install numpy scipy pandas matplotlib flask enum34 pillow odfpy sh nmap scikit-image uuid setproctitle psutil`
 
 ### Emailing
 
@@ -22,7 +22,7 @@ In the latter case, mails will attempt to send from the reciever's mail address.
 
 ### Old UI specific dependencies
 
-`flask` and `enum34` can be omitted from above list, but add `gtk2, gobject, cairo`
+`flask` and `enum34` can be omitted from above list, but add `gtk2 gobject cairo`
 ## Scripts
 
 Depending your OS and how Scan-o-Matic was installed, you may have to append your `$PATH` for easy access to the executable scripts. This typically happens when installing for one user. The end of the installation script prompts guidance for how to fix this issue.
