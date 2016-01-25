@@ -20,6 +20,12 @@ For mailing capabilities, an smpt server needs to accessible. This can either be
 
 In the latter case, mails will attempt to send from the reciever's mail address. These may end up in junk folders, so use the settings to send a test mail (*to be implemented*).
 
+### QC Films
+
+The `scanomatic.qc` submodule includes several easy-access film-making functions. To be able to produce films, `matplotlib` will need `ffmpeg` installed. On debian-based linux:
+
+    sudo apt-get install ffmpeg
+
 ### Old UI specific dependencies
 
 `flask` and `enum34` can be omitted from above list, but add `gtk2 gobject cairo`
