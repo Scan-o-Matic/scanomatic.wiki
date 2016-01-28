@@ -6,3 +6,34 @@ For those interested, the files are stored at:
 
 # Using the UI
 
+## Creating a new fixture
+
+Creating a fixture is a two-part procedure. As a first step the path to a scanned image (using the intended scanner at the correct settings) with the fixture in it, a name for the fixture and the number of fixture position and orientation markers included on the fixture (typically 3):
+
+![Orientation Marker](https://github.com/local-minimum/scanomatic/blob/expanding-traits/data/images/orientation_marker_150dpi.png)
+
+Upon submitting it may take a little while for the server to analyse the fixture. But as soon as it is done you should see the selected image with the orientation markers correctly identified with a superimposed circle and 'X'.
+
+First, select the type of calibration strip used in the drop-down below the image.
+
+Second, mark the area that holds the grayscale calibration strip. Marking is done by click-dragging the mouse to indicate the relevant area rectangle. There is an interactive visualisation of the area being created as you do this. Once you release the mouse, Scan-o-Matic will try to find a grayscale in the area if the grayscale has yet to be detected. If successful, you will see the area marked with a 'G' and a plot indicating the analysed grayscale.
+
+If you are unhappy with any area, you can just click inside it to remove it.
+
+Now, mark out the plates in the fixture. The plates should have some margin to the actual colonies, but it's typically not a problem including the plastic border and a little more (if you want). The numbers will rearrange themselves according to an internal logic that ensures all fixtures have the same plate order.
+
+When done with the plates. Just press save and that's it. 
+
+## Updating a fixture
+
+Simply select a fixture from the drop-down.
+
+This will take you past the first step of fixture creation into the second part where plates and grayscale are marked.
+
+## Deleting
+
+Select a fixture as you would when updating it and press delete.
+
+## Un-Deleting
+
+When deleting fixtures, they are actually not deleted, but their config-files renamed. So just head into `$HOME/.scan-o-matic/config/fixutres/` and find the file with the matching name (files use underscore instead of space) and rename it to fit the pattern  of the other fixtures in that folder.
