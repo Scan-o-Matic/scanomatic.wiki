@@ -82,27 +82,27 @@ To see if you need hacking the scanner, plug in the scanner and see if the light
 
 *Take customary safety measures such as anti-static bracelets.*
 
-![Preparations](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/01_preparations.jpg)
+![Preparations](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/01_preparations.jpg)
 
 Remove all connections (Power, USB, Lid cable).
  
-![Remove Lid](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/02_remove_lid.jpg)
+![Remove Lid](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/02_remove_lid.jpg)
 
 Remove the lid completely and carefully and put it to the side.
 
-![Expose Screws](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/03_expose_screws.jpg)
+![Expose Screws](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/03_expose_screws.jpg)
 
 Expose the screws that hold the cover of the unit (4 screws), with some small pointed thing like a pin.
 
-![Unscrew](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/04_unscrew.jpg)
+![Unscrew](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/04_unscrew.jpg)
 
 Unscrew the screws.
 
-![Bend loose cover](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/05_bend_loose.jpg)
+![Bend loose cover](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/05_bend_loose.jpg)
 
 Carefully take a flat screw driver and bend loose the cover.
 
-![Insert wedge](https://github.com/local-minimum/scanomatic/blob/new-ui/scanner_hack/06_insert_wedge.jpg)
+![Insert wedge](https://github.com/local-minimum/scanomatic/blob/master/scanner_hack/06_insert_wedge.jpg)
 
 Construct a suitable wedge (we used some paper and tape) and insert it as shown between the plastic outer part of the power button and the inner part of the button. _Make sure the wedge doesn't extend further up than the original button did._ The effect being that the power button according to the scanner is always pushed in.
 
