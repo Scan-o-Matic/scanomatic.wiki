@@ -1,4 +1,4 @@
-Starting an experiment requires that you have [scanners installed|Settings] and that no-one is using the scanner.
+Starting an experiment requires that you have [[scanners installed|Settings]] and that no-one is using the scanner.
 
 # Starting an experiment.
 
