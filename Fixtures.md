@@ -8,7 +8,7 @@ For those interested, the files are stored at:
 
 ## Orientation markers
 
-Using a over-head sheet or similarly transparent print target, print the orientation marker:
+Using a over-head sheet or similarly transparent print target, print the orientation marker. _It is important that they get the right size_:
 
 [Orientation Marker (svg)](https://github.com/local-minimum/scanomatic/blob/master/data/images/orientation_markers.svg) | [Orientation Marker (png, print with 600dpi)](https://github.com/local-minimum/scanomatic/blob/master/data/images/orientation_marker_600dpi.png) | [Orientation Marker (png, print with 150dpi)](https://github.com/local-minimum/scanomatic/blob/master/data/images/orientation_marker_150dpi.png)
 
