@@ -35,6 +35,22 @@ If it doesn't try `sudo scanimage -L` and see if that works
 
 You need to add a udev rule
 
+If your folder `lib/udev/rules.d/` folder contains a file called `40-libsane.rules`, check that subsection else or if that doesn't do the trick you can manually hack your own file:
+
+#### Hack your own udev rules file
+
+First run `sudo sane-fine-scanners` and take note of the vendor and product id.
+
+We'll add a new file by: `sudo gedit /lib/udev/rules.d/10-local.rules` and add the following (or your own) depending on your need:
+
+##### Epson V800
+
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="04b4", ATTRS{idProduct}=="0151", GROUP="scanner2", MODE="0666"
+
+Note that `scanner2` is the name of the current user and should be updated to the user you are logged in as.
+
+#### Updating `40-libsane.rules`
+
 `sudo gedit /lib/udev/rules.d/40-libsane.rules`
 
 Find the lines that say:
