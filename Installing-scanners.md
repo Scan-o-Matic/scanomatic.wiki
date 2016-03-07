@@ -4,7 +4,9 @@ Scan-o-Matic uses SANE to perform the actual scans. Have your scanner connected 
 
 First try to install sane using the [default installation](https://help.ubuntu.com/community/sane), the first step of the instructions only needed. If you are having issues getting everything to work you should consider compiling the [latest version of SANE](https://help.ubuntu.com/community/CompileSaneFromSource). Note that if you only use Epson V700 and V800 scanners with the computer you can limit the back-ends to 'epson2' to save time (see relevant part of instructions).
 
-## Verify that scanner works
+## (1) Verify that scanner works
+
+Make sure `scan-o-matic_server` and `scan-o-matic` aren't running. Then plug in and power up all scanners.
 
 Verify that SANE detects your scanner by first typing
 
@@ -33,13 +35,16 @@ If you got such output SANE is now working.
 
 If it doesn't try `sudo scanimage -L` and see if that works
 
-### Only `sudo scanimage -L` works
+## (2) Fixing SANE probles
+### (2.1) Preparations
 
-You need to add a udev rule. When you are done you should run `sudo udevadm control --reload` and reconnect the scanner(s).
+Make sure you know the vendor and product id, if you don't then run `sudo sane-find-scanner` when the scanner is plugged in and powered up.
+
+You need to add a udev rule. 
 
 If your folder `lib/udev/rules.d/` folder contains a file called `40-libsane.rules`, check that subsection else or if that doesn't do the trick you can manually hack your own file:
 
-#### Hack your own udev rules file
+#### (2.2a) Hack your own udev rules file
 
 First run `sudo sane-fine-scanners` and take note of the vendor and product id.
 
@@ -51,7 +56,7 @@ We'll add a new file by: `sudo gedit /lib/udev/rules.d/10-local.rules` and add t
 
 Note that `scanner2` is the name of the current user and should be updated to the user you are logged in as.
 
-#### Updating `40-libsane.rules`
+#### (2.2b) Updating `40-libsane.rules`
 
 `sudo gedit /lib/udev/rules.d/40-libsane.rules`
 
@@ -69,10 +74,38 @@ And after that add
 # Epson V800 | GT-X980                                                                                
 ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="0151", ENV{libsane_matched}="yes"
 ```
+### (2.3) Load the updated udev rules
 
-Save and exit. You need to shut down and restart the scanner (and potentially reboot the computer). Then try `scanimage -L` again.
+When you are done you should run `sudo udevadm control --reload` and reconnect the scanner(s).
 
-### `scanimage` wont list the scanner no matter what I do.
+Try `scanimage -L` again, if everything is fine great!
+
+### (2.4) Making scanner sane.d
+
+In our example we use the epson2-backend. You know the name of the backend by running `sudo scanimage -L` and it will output something about the scanner similar to `epson2:libusb:001:003`. The first thing there is the backend.
+
+Now for `epson2` we need to edit the file `/etc/sane.d/epson2.conf`. In case you have another backend, there should be a file with the relevant name in the same folder.
+
+A bit down there's a line with only `usb` and below that a couple of commented lines:
+
+    # For libusb support for unknown scanners use the following command
+    # usb <product ID> <device ID>
+    # e.g.:
+    # usb 0x4b8 0x110
+
+Below that we add the line:
+
+    usb 0x4b8 0x151
+
+Where, as the comment says we added the product and device ID.
+
+Unplug and plug in scanners.
+
+Try `scanimage -L` again, if everything is fine great!
+
+If it doesn't try rebooting and see if it works then. Else continue to the next section.
+
+### (2.5) `scanimage` wont list the scanner no matter what I do.
 
 Try updating to the most recent version of SANE following [the instruction about compiling SANE from source](https://help.ubuntu.com/community/CompileSaneFromSource). You only need the `epson2` back-end for the purpose of Scan-o-Matic.
 
