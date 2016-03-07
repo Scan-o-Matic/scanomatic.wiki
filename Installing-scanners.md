@@ -35,7 +35,7 @@ If it doesn't try `sudo scanimage -L` and see if that works
 
 ### Only `sudo scanimage -L` works
 
-You need to add a udev rule
+You need to add a udev rule. When you are done you should run `sudo udevadm control --reload` and reconnect the scanner(s).
 
 If your folder `lib/udev/rules.d/` folder contains a file called `40-libsane.rules`, check that subsection else or if that doesn't do the trick you can manually hack your own file:
 
