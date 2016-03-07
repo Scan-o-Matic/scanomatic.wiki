@@ -16,6 +16,8 @@ This outputs a whole lot of stuff, but if you find a row looking like:
 
 Then that's your Epson (vendor=0x04b8) scanner. Product version and the libusb-thing may vary.
 
+If `sane-find-scanner` seems to not have permissions, you can try `sudo sane-find-scanner`.
+
 Second try:
 
 `scanimage -L`
