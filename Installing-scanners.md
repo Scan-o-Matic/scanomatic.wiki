@@ -111,6 +111,28 @@ Try updating to the most recent version of SANE following [the instruction about
 
 You might still need to fix the udev-rules according the the previous instructions once installed.
 
+### (2.6) The scanner doesn't scan the full area.
+
+_This step only describes the problem with the hidden secondary TPU-mode present on some Epson scanners._
+_Make sure this applies to your scanner model before attempting these instructions._
+_Erroneously applying them to a model, that doesn't support this will probably **destroy** the scanner._
+_Do this at your own risk:_
+
+For this step you need to have a downloaded version of the sane-backends source code as well as know the ID of the
+scanner model that sane uses internally.
+
+Open the file `backends/epson2-ops.c`. In version 1.0.26 of SANE, the code that needs changing appears
+on line 738. There should be a comment row `/* TPU2 */` before it. If you have another version of
+SANE and line 738 seems wrong, then do a search for `TPU2`.
+
+The line may look like:
+
+    if (e2_model(s, "GT-X800") || e2_model(s, "GT-X900") ) {
+
+And in the case of the Epson V800, which has the name `GT-X980` you would need to change the line to:
+
+    if (e2_model(s, "GT-X800") || e2_model(s, "GT-X900") || e2_model(s, "GT-X980")) {
+
 
 ## Configuring Scan-o-Matic
 
