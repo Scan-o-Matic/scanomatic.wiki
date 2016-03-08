@@ -111,6 +111,9 @@ Try updating to the most recent version of SANE following [the instruction about
 
 You might still need to fix the udev-rules according the the previous instructions once installed.
 
+When you've installed a new version you should make sure that you don't have a mismatch in your install by running `scanimage -V`. The versions should be identical for both components and should match the one you just installed.
+If you have problems, the look at [the question and answer here](https://askubuntu.com/questions/203560/building-sane-from-git-source-produce-backend-missmatch-on-12-04-even-if-built-l).
+
 ### (2.6) The scanner doesn't scan the full area.
 
 _This step only describes the problem with the hidden secondary TPU-mode present on some Epson scanners._
