@@ -35,7 +35,13 @@ If you got such output SANE is now working.
 
 If it doesn't try `sudo scanimage -L` and see if that works
 
-## (2) Fixing SANE probles
+Next, when the scanner gets correctly listed with `scanimage -L` validate that the installed version of SANE can use the scanner correctly. This applies to Epson scanners V700 and V800 among others. Run `scanimage --help | grep -e"--source"` which should output something like:
+
+    --source Flatbed|Transparency Unit|TPU8x10 [Flatbed]
+
+It is important that there are two TPU-modes as above. The name of the second mode may vary, but in recent versions of SANE it is called TPU8x10. If the second TPU-mode doesn't appear, go through the steps below on scanner not scanning the entire image area.
+
+## (2) Fixing SANE problems
 ### (2.1) Preparations
 
 Make sure you know the vendor and product id, if you don't then run `sudo sane-find-scanner` when the scanner is plugged in and powered up.
