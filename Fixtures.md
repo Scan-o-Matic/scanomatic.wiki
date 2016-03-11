@@ -42,6 +42,8 @@ If you are unhappy with any area, you can just click inside it to remove it.
 
 Now, mark out the plates in the fixture. The plates should have some margin to the actual colonies, but it's typically not a problem including the plastic border and a little more (if you want). The numbers will rearrange themselves according to an internal logic that ensures all fixtures have the same plate order.
 
+**NOTE:** It is good practice to leave some distance between the plate marking borders and the image border in case the scanner causes an offset in where the image starts image to image.
+
 When done with the plates. Just press save and that's it. 
 
 ## Updating a fixture
