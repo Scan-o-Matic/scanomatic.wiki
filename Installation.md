@@ -12,7 +12,12 @@ The recommended way to install Scan-o-Matic is to run
 
 If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get install python-pip`), you can install all required packages with *(Depending of your system, it might be possible to skip installing as `sudo`)*:
 
-`sudo pip install numpy scipy pandas matplotlib flask enum34 pillow odfpy sh nmap scikit-image uuid setproctitle psutil`
+`sudo pip install numpy scipy pandas matplotlib flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil`
+
+You may want to include `nmap` to give Scan-o-Matic the ability of searching for the power manager on the LAN. In that case you first have to install the program `nmap` and then its python bindings. On Ubuntu:
+
+    sudo apt-get install nmap
+    sudo pip install nmap
 
 ### Emailing
 
