@@ -1,5 +1,7 @@
 This page illustrates how to do a manual re-gridding in the rare case that the grid was misplaced.
 
+Manual re-gridding is triggered by passing gridding offsets (`model.grid_model.gridding_offsets`), while grid detection is invoked if this field is empty (`model.grid_model.gridding_offsets = None`, which is default). We'll get to this further down. 
+
 **Implementation of this feature is currently only available in the `dev` and `experimental` branches of scanomatic and is not yet fully tested**
 
 Before you start you need to ensure that the `scan-o-matic_server` is running. It is started automatically when `scan-o-matic` is launched, but you could also start it from a command-line by typing `scan-o-matic_server`.
