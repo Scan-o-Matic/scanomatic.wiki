@@ -40,9 +40,13 @@ Some notes on this:
 
 Forth we specify the offsetting we want: 
 
-    model.grid_model.gridding_offsets = ((1, 0), (0, -2), None, None)
+    model.grid_model.gridding_offsets = ((1, 0), (0, -2), None, (0, 0))
 
-This code above implies that we wish to update the grids of the first two plates while we want to keep the grids for the two last.
+This code above implies that:
+
+* we wish to update the grids of the first two plates
+* while we want to do a novel grid detection on the third
+* and keep the grid as it was on the forth plate.
 
 The first plate will be shifted one step along the long axis and be shifted towards the grid origin position.
 The second plate will be shifted two steps along the short axis and here also towards the grid origin.
