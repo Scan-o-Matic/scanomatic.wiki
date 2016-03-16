@@ -47,7 +47,6 @@ This code above implies that:
 * we wish to update the grids of the first two plates
 * while we want to do a novel grid detection on the third
 * and keep the grid as it was on the forth plate.
-
 * The first plate will be shifted one step along the **long axis** and be shifted **away** the reference grid origin position. _In a grid image this moves the grid to the **left**_
 * The second plate will be shifted two steps along the **short axis** and **towards** the reference grid origin. _In a grid image this moves the grid **up**_
 
