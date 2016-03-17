@@ -2,7 +2,6 @@
 
 *Older versions are extremely hard to get working on OS/X and should therefor only be considered compatible with Linux*
 
-[Version of Scan-o-Matic that can compile projects, run analysis and feature extraction](http://130.241.156.20/scan-o-matic_old_for_anal_extr.tar.gz)
 
 [Version of Scan-o-Matic that handles Quality Control](http://130.241.156.20/SoM_old_fixed_dual_install.tar.gz)
 
