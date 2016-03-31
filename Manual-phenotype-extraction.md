@@ -50,6 +50,11 @@ If we want only the results where meta-data matches a criteria we do:
 
     S = P.find_in_meta_data(u'201-37')
 
+If you want to limit to a column:
+
+    S = P.find_in_meta_data(u'201-37', column=0)
+
+of you can give column by header name if they have headers in the meta-data.
 This selection object can be used and combined with other selection objects (e.g. `S1 + S2`).
 
 ### Example plotting a selected groups of curves:
