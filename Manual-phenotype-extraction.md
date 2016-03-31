@@ -38,3 +38,28 @@ If you wish to obtain some specific phenotype's non-normed data you can easily d
     from scanomatic.dataProcessing.growth_phenotypes import Phenotypes
     GT = P.get_phenotype(Phenotypes.GenerationTime)
 
+## Getting some specific results from an analysis
+
+Load results and if you haven't added meta-data before load meta-data too:
+
+    from scanomatic.dataProcessing import phenotyper
+    P = phenotyper.Phenotyper.LoadFromState(".")
+    P.load_meta_data("/home/martin/Data2/scan-o-matic/qc_plate_layout.ods")
+
+If we want only the results where meta-data matches a criteria we do:
+
+    S = P.find_in_meta_data(u'201-37')
+
+This selection object can be used and combined with other selection objects (e.g. `S1 + S2`).
+
+### Example plotting a selected groups of curves:
+
+    from matplotlib import pyplot as plt
+    plt.ion()
+    plt.semilogy(P.times, S.smooth_growth_data[1].T, basey=2)
+    plt.legend(S.meta_data[1], loc="lower right")
+    plt.xlabel("Time [h]")
+    plt.ylabel("Population size [cells]")
+
+This plots the matching curves from plate indexed 1 (plate 2)
+
