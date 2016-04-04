@@ -40,7 +40,7 @@ If you wish to obtain some specific phenotype's non-normed data you can easily d
 
 ## Getting some specific results from an analysis
 
-Load results and if you haven't added meta-data before load meta-data too:
+Load results and if you haven't added meta-data before load meta-data too. Files that contain the meta-data must conform to [[Meta Data format specification|Strain-meta-data-importable-formats]]:
 
     from scanomatic.dataProcessing import phenotyper
     P = phenotyper.Phenotyper.LoadFromState(".")
