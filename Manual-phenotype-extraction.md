@@ -68,3 +68,59 @@ This selection object can be used and combined with other selection objects (e.g
 
 This plots the matching curves from plate indexed 1 (plate 2)
 
+## Manual QC
+
+First load the phenotype state:
+
+    from scanomatic.dataProcessing import phenotyper
+    P = phenotyper.Phenotyper.LoadFromState(".")
+
+Adding a filter setting for a specific position is done as follows:
+
+    P.add_position_mark(0, (1, 2), phenotype=phenotyper.Phenotypes.GenerationTime, position_mark=phenotyper.Filter.BadData)
+
+This implies plate index 0, coordinate `(1, 2)` will for Generation Time be marked as `BadData`. All indices count from 0.
+
+If no phenotype will be valid for a position you switch to `phenotype=None` (default value):
+
+    P.add_position_mark(2, (10, 12), phenotype=None, position_mark=phenotyper.Filter.Empty)
+
+Remember to save the state when you are done, but note that this curve-filter becomes incompatible with the old QC interface!
+
+The possible filters are:
+
+    Filter.OK
+    Filter.NoGrowth
+    Filter.Empty
+    Filter.BadData
+    Filter.UndecidedProblem
+
+The `Filter.UndecidedProblem` shouldn't really be used by the user, that is an automatic assignment from Scan-o-Matic if a phenotype value is not finite.
+
+To undo position marks use:
+
+    P.undo(plate=0)
+
+Which will undo the most recent change to the plate with index 0.
+
+## Manual normalizing
+
+There is by default only some of the phenotypes that will be normalized, displayed if you do:
+
+    P.phenotypes_that_normalize
+
+If you want to add or remove some of the phenotypes you can do it by:
+
+    P.remove_phenotype_from_normalization(phenotyper.Phenotypes.ExperimentGrowthYield)
+    P.add_phenotype_to_normalization(phenotyper.Phenotypes.InitialValue)
+
+Then phenotypes are normalized by:
+
+    P.normalize_phenotypes()
+
+If you save state, normalized phenotypes will also be saved.
+If you want access to an individual normalized phenotype you do:
+
+    P.get_phenotype(phenotyper.Phenotypes.GenerationTime, normalized=True)
+
+See above on getting specific results.
