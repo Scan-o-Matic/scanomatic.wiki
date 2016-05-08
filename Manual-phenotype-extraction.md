@@ -5,10 +5,11 @@ First navigate to the analysis folder of interest and start `ipython`.
 
 Second import the dependencies needed:
 
-    from scanomatic.dataProcessing.growth_phenotypes import PhenotypeDataType
-    from scanomatic.dataProcessing import phenotyper
+    from scanomatic.data_processing.growth_phenotypes import PhenotypeDataType
+    from scanomatic.data_processing import phenotyper
+(in old versions of Scan-o-Matic data_processing might be named dataProcessing)
 
-Second, load the previous state of the analysis and feature extraction:
+Second, load the previous state of the analysis and feature extraction: 
 
     P = phenotyper.Phenotyper.LoadFromState(".")
 
@@ -35,16 +36,18 @@ There's currently no fast and easy way to redo spatial normalization, but this w
 
 If you wish to obtain some specific phenotype's non-normed data you can easily do that by e.g.:
 
-    from scanomatic.dataProcessing.growth_phenotypes import Phenotypes
+    from scanomatic.data_processing.growth_phenotypes import Phenotypes
     GT = P.get_phenotype(Phenotypes.GenerationTime)
+(in old versions of Scan-o-Matic data_processing might be named dataProcessing)
 
 ## Getting some specific results from an analysis
 
 Load results and if you haven't added meta-data before load meta-data too. Files that contain the meta-data must conform to [[Meta Data format specification|Strain-meta-data-importable-formats]]:
 
-    from scanomatic.dataProcessing import phenotyper
+    from scanomatic.data_processing import phenotyper
     P = phenotyper.Phenotyper.LoadFromState(".")
     P.load_meta_data("/home/martin/Data2/scan-o-matic/qc_plate_layout.ods")
+(in old versions of Scan-o-Matic data_processing might be named dataProcessing)
 
 If we want only the results where meta-data matches a criteria we do:
 
@@ -72,8 +75,9 @@ This plots the matching curves from plate indexed 1 (plate 2)
 
 First load the phenotype state:
 
-    from scanomatic.dataProcessing import phenotyper
+    from scanomatic.data_processing import phenotyper
     P = phenotyper.Phenotyper.LoadFromState(".")
+(in old versions of Scan-o-Matic data_processing might be named dataProcessing)
 
 Adding a filter setting for a specific position is done as follows:
 
