@@ -11,6 +11,7 @@ _You need the `scan-o-matic_server` running_
     m.compilation = "/your/abs/path/to/data/some_project.project.compilation"
     m.suppress_non_focal = True
     m.focus_position = (3,1,1)
+    rc = get_client(admin=True)
     rc.create_analysis_job(AnalysisModelFactory.to_dict(m))
 
 Some notes on the above example.
