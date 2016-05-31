@@ -22,7 +22,8 @@ If `pip` is already installed on the system you can install all required package
 
 
 If using USB booted Ubuntu `pip` might not install all packages correctly (specifically matplotlib), however on Ubuntu you can also install all packages via apt get instead, ex:
-`sudo apt-get install python-matplotlib` 
+
+    sudo apt-get install python-matplotlib
 
 
 You may want to include `nmap` to give Scan-o-Matic the ability of searching for the power manager on the LAN. In that case you first have to install the program `nmap` and then its python bindings. On Ubuntu:
