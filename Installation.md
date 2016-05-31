@@ -10,22 +10,26 @@ The recommended way to install Scan-o-Matic is to run
 
 ## Dependencies
 
+**If pip is not installed**
 `pip` is a tool for managing and installing python packages that is a convenient way to install the necessary python packages. On Ubunbu, one can install `pip` with `sudo apt-get install python-pip`, however users running Ubuntu 16.04 from a USB has experienced problems with this and might need to do the following: 
 
     sudo add-apt-repository universe
     sudo apt-get update
     sudo apt install python-pip
 
+**If pip is installed**
 If `pip` is already installed on the system you can install all required packages with the following commands *(depending of your system, it might be possible to skip installing as `sudo`)*:
 
     sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil
 
 
+**Problems with USB booted Ubuntu**
 If using USB booted Ubuntu `pip` might not install all packages correctly (specifically matplotlib), however on Ubuntu you can also install all packages via apt get instead, ex:
 
     sudo apt-get install python-matplotlib
 
 
+**Installing power manager searching** 
 You may want to include `nmap` to give Scan-o-Matic the ability of searching for the power manager on the LAN. In that case you first have to install the program `nmap` and then its python bindings. On Ubuntu:
 
     sudo apt-get install nmap
