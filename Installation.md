@@ -21,7 +21,7 @@ If `pip` is already installed on the system you can install all required package
 `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil`
 
 
-If using USB booted Ubuntu pip might not install all packages correctly (specifically matplotlib), on Ubuntu you can install all packages via apt get instead, ex:
+If using USB booted Ubuntu `pip` might not install all packages correctly (specifically matplotlib), however on Ubuntu you can also install all packages via apt get instead, ex:
 `sudo apt-get install python-matplotlib` 
 
 
