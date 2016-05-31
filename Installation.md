@@ -10,7 +10,7 @@ The recommended way to install Scan-o-Matic is to run
 
 ## Dependencies
 
-If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get install python-pip`), you can install all required packages with *(Depending of your system, it might be possible to skip installing as `sudo`)*:
+If `pip` is installed on the system (On Ubunbu, install `pip` with `sudo apt-get install python-pip`, alternatively see instructions at https://pip.pypa.io/en/stable/installing/), you can install all required packages with *(Depending of your system, it might be possible to skip installing as `sudo`)*:
 
 `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil`
 
