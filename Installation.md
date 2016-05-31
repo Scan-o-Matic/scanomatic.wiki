@@ -16,7 +16,7 @@ The recommended way to install Scan-o-Matic is to run
     sudo apt-get update
     sudo apt install python-pip
 
-If `pip` is already installed on the system you can install all required packages with *(Depending of your system, it might be possible to skip installing as `sudo`)*:
+If `pip` is already installed on the system you can install all required packages with the following commands *(depending of your system, it might be possible to skip installing as `sudo`)*:
 
 `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil`
 
