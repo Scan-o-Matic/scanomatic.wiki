@@ -78,3 +78,15 @@ To start the UI (which will start the server) run `scan-o-matic`.
 The data-payload will be copied to `$HOME/.scan-o-matic/`. It consists of the UI-server files, settings, fixtures and global log-files.
 
 Scan-o-Matic attempts at producing human readable files, so feel free to look around.
+
+# Installing on Windows
+
+Our first recommendation is: "don't", at least not yet.
+
+The best alternative is to consider a dedicated Linux server. Especially if you plan to setup a scanning-computer, you already have one. In this case you don't need to install Scan-o-Matic on your windows computer. All you have to do is navigate to the 5000-port of said Linux server in your web-browser.
+
+The second best option which is yet to be tested by us is to wait for the Windows 10 update rolling out during summer 2016 that will empower Windows with a fully fledged Linux compatible command-line shell. Then, it should be easy to follow the instructions on how to install Scan-o-Matic for Linux.
+
+The third best alternative is to buy an USB-stick (we would recommend at least 16GB) and install Ubuntu on it. That way you can boot into Linux and use Scan-o-Matic natively without any issues and keep your Windows installation intact.
+
+If you have refused update to Windows 10 or can't wait the following steps should get the analysis aspect of Scan-o-Matic up and running on your Windows computer.
