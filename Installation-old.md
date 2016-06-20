@@ -1,5 +1,8 @@
 # Downloading old versions
 
+*2016-06-20: We are soon ready to show an early-alpha version of the new QC-interface that will ship with the
+current version of Scan-o-Matic, so consider waiting if it is not time critical to get the QC done. Of course, if you run on linux there's no problem installing the deprecated version of QC, it has the basic features of the new one.*
+
 *Older versions are extremely hard to get working on OS/X and should therefor only be considered compatible with Linux*
 
 
