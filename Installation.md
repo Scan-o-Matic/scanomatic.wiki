@@ -2,9 +2,13 @@ Scan-o-Matic is written as a python-package. It also contains several scripts an
 
 Because Scan-o-Matic runs as a server, it is our strong recommendation that a dedicated Linux computer be installed with Scan-o-Matic. This can be the same computer as the computer that actually performs the scanning-operation (i.e. a single install), or the more robust setup where one or more dedicated server computers are setup. Once a Linux server is setup, the users can use their web-browsers to access the user interface.
 
-**A note on data and network security, please read carefully!**
+## A note on data and network security, please read carefully!
 
 The current installment of Scan-o-Matic does not employ any credential's authentication for accessing the UI. A running instance of Scan-o-Matic comprise of two servers. A web-server that by default serves the port 5000 and an rpc-server that serves port 12345 by default. The latter has a very light-weight security measure, the former non. __So, it is vital that Scan-o-Matic is run behind firewalls that doesn't allow access to these ports from the outside__. It is in other words the responsibility of the user to ensure data security.
+
+## Setting up the scanning computer
+
+The laboratory computer that controls the scanners uses the same software as those concerned with analysis. There's no strict division, however, while the analysis aspects can be installed and run, control of peripherals such as needed by Scan-o-Matic to operate the scanners, is a Linux-only deal. It may be possible to port the functionality to other operating systems, and should you succeed, please consider letting us know how and do a pull request on your code changes.
 
 # Default installation (Debian-based Linux)
 
