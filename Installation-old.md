@@ -22,4 +22,4 @@ On Ubuntu 14.04, the following will install the required packages for using the 
 
 # Starting the interface
 
-Within the Scan-o-Matic folder execute the script `./run_scanomatic_qc.py` or `./scanomatic.py`
+You launch the QC-interface with `scan-o-matic_deprecated_qc`.
