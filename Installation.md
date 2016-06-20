@@ -1,8 +1,18 @@
 Scan-o-Matic is written as a python-package. It also contains several scripts and a data-folder. The package and the scripts will be installed in accordance with where your operating system installs python-files. The location may also vary if installed globally or for one user.
 
+Because Scan-o-Matic runs as a server, it is our strong recommendation that a dedicated Linux computer be installed with Scan-o-Matic. This can be the same computer as the computer that actually performs the scanning-operation (i.e. a single install), or the more robust setup where one or more dedicated server computers are setup. Once a Linux server is setup, the users can use their web-browsers to access the user interface.
+
+**A note on data and network security, please read carefully!**
+
+The current installment of Scan-o-Matic does not employ any credential's authentication for accessing the UI. A running instance of Scan-o-Matic comprise of two servers. A web-server that by default serves the port 5000 and an rpc-server that serves port 12345 by default. The latter has a very light-weight security measure, the former non. __So, it is vital that Scan-o-Matic is run behind firewalls that doesn't allow access to these ports from the outside__. It is in other words the responsibility of the user to ensure data security.
+
+# Default installation (Debian-based Linux)
+
+_(For installation on Mac and Windows look further down)_
+
 The first step is to clone or download a copy of the `master` branch of the scanomatic [repository](https://github.com/local-minimum/scanomatic)
 
-Then `cd` into the unpacked/cloned directory of Scan-o-matic.
+Then `cd` into the unpacked/cloned directory of Scan-o-Matic.
 
 The recommended way to install Scan-o-Matic is to run
 
