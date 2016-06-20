@@ -1,6 +1,6 @@
 Scan-o-Matic is written as a python-package. It also contains several scripts and a data-folder. The package and the scripts will be installed in accordance with where your operating system installs python-files. The location may also vary if installed globally or for one user.
 
-Because Scan-o-Matic runs as a server, it is our strong recommendation that a dedicated Linux computer be installed with Scan-o-Matic. This can be the same computer as the computer that actually performs the scanning-operation (i.e. a single install), or the more robust setup where one or more dedicated analysis server computers are setup. Once a Linux server is setup, the users can use their web-browsers to access the user interface.
+Because Scan-o-Matic runs as a server, it is our strong recommendation that a dedicated Linux computer be installed with Scan-o-Matic. This can be the same computer as the computer that actually performs the scanning-operation (i.e. a single install), or the more robust setup where one or more dedicated analysis server computers are setup. Once a Linux server is setup, the users can use their web-browsers irrespective of their operating systems to access the user interface without the need for any user install.
 
 ## A note on data and network security, please read carefully!
 
