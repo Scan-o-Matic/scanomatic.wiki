@@ -8,7 +8,7 @@ The current installment of Scan-o-Matic does not employ any credential's authent
 
 ## Setting up the scanning computer
 
-The laboratory computer that controls the scanners uses the same software as those concerned with analysis. There's no strict division, however, while the analysis aspects can be installed and run, control of peripherals such as needed by Scan-o-Matic to operate the scanners, is a Linux-only deal. It may be possible to port the functionality to other operating systems, and should you succeed, please consider letting us know how and do a pull request on your code changes.
+The laboratory computer that controls the scanners uses the same software as those concerned with analysis. There's no strict division, however, while the analysis aspects can be installed and run on any computer, control of peripherals such as needed by Scan-o-Matic to operate the scanners, is a Linux-only deal. It may be possible to port the functionality to other operating systems, and should you succeed, please consider letting us know how and do a pull request on your code changes.
 
 # Python version
 
