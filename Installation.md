@@ -10,6 +10,10 @@ The current installment of Scan-o-Matic does not employ any credential's authent
 
 The laboratory computer that controls the scanners uses the same software as those concerned with analysis. There's no strict division, however, while the analysis aspects can be installed and run, control of peripherals such as needed by Scan-o-Matic to operate the scanners, is a Linux-only deal. It may be possible to port the functionality to other operating systems, and should you succeed, please consider letting us know how and do a pull request on your code changes.
 
+# Python version
+
+Scan-o-Matic is written for python 2.7.x and will only run on such installations.
+
 # Default installation (Debian-based Linux)
 
 _(For installation on Mac and Windows look further down)_
@@ -83,6 +87,10 @@ The data-payload will be copied to `$HOME/.scan-o-matic/`. It consists of the UI
 
 Scan-o-Matic attempts at producing human readable files, so feel free to look around.
 
+# Installing on Mac
+
+Mac-users can refer to the Linux section but use `port` or `homebrew` to setup the system.
+
 # Installing on Windows
 
 Our first recommendation is: "don't", at least not yet.
@@ -93,4 +101,10 @@ The second best option which is yet to be tested by us is to wait for the Window
 
 The third best alternative is to buy an USB-stick (we would recommend at least 16GB) and install Ubuntu on it. That way you can boot into Linux and use Scan-o-Matic natively without any issues and keep your Windows installation intact.
 
-If you have refused update to Windows 10 or can't wait the following steps should get the analysis aspect of Scan-o-Matic up and running on your Windows computer.
+If you have refused update to Windows 10 or can't wait the following alternatives should get the analysis aspect of Scan-o-Matic up and running on your Windows computer.
+
+There's ample information on the Internet on the particulars of installing the various dependencies. Feel free to expand the relevant parts here, should there be a need.
+
+* Alt 1: Get the needed compiled binaries for the dependencies from [Christophe Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+* Alt 2: Use [Anaconda](https://www.continuum.io/downloads)
+* Alt 3: Use [WinPython](https://winpython.github.io/)
