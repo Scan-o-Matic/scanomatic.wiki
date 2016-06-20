@@ -4,7 +4,7 @@ Because Scan-o-Matic runs as a server, it is our strong recommendation that a de
 
 ## A note on data and network security, please read carefully!
 
-The current installment of Scan-o-Matic does not employ any credential's authentication for accessing the UI. A running instance of Scan-o-Matic comprise of two servers. A web-server that by default serves the port 5000 and an rpc-server that serves port 12345 by default. The latter has a very light-weight security measure, the former non. __So, it is vital that Scan-o-Matic is run behind firewalls that doesn't allow access to these ports from the outside__. It is in other words the responsibility of the user to ensure data security.
+The current installment of Scan-o-Matic does not employ any credential's authentication for accessing the UI. A running instance of Scan-o-Matic comprise of two servers. A web-server that by default serves the port 5000 and an rpc-server that serves port 12451 by default. The latter has a very light-weight security measure, the former has non. __So, it is vital that Scan-o-Matic is run behind firewalls that doesn't allow access to these ports from the outside__. It is in other words the responsibility of the user to ensure data security. If `scan-o-matic` is launched with the flag `--local` it should refuse connections to the UI server from the net.
 
 ## Setting up the scanning computer
 
