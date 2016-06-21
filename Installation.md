@@ -89,7 +89,20 @@ Scan-o-Matic attempts at producing human readable files, so feel free to look ar
 
 # Installing on Mac
 
-Mac-users can refer to the Linux section but use `port` or `homebrew` to setup the system.
+For following these instructions you must have `homebrew` and `easy_install` installed.
+
+1. First install `pip`, the package manager for Python: `sudo easy_install pip`
+2. Use `pip` to install some of the python dependencies: `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
+ 2.1. If `matplotlib` causes problems, you may need to set permissions in `/Library/Frameworks` so that you are allowed to write.
+3. Drink a cup of coffee or sip on your tea, if that is what you prefer.
+4. _Optional_ intalling `nmap`, this is used only for scanner control.
+ 1. Instructions for the program itself are found [here](https://nmap.org/book/inst-macosx.html)
+ 2. Install the python-module `sudo pip install python-nmap` 
+5. For video compilations install `ffmpeg`: `brew install ffmpeg`
+6. Install the version of `scan-o-matic` you wish to have.
+ 1. Download to somewhere nice
+ 2. Change to that directory and run `python setup.py install --user`.
+ 3. There may appear a message at the end of the install about reaching the exectuables. Make sure you follow these instructions.
 
 # Installing on Windows
 
