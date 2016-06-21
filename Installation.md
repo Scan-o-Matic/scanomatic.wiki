@@ -93,8 +93,8 @@ For following these instructions you must have `homebrew` ([how to install](http
 
 1. First install `pip`, the package manager for Python: `sudo easy_install pip`
 2. Use `pip` to install some of the python dependencies: `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
- 2.1. If `matplotlib` causes problems, you may need to set permissions in `/Library/Frameworks` so that you are allowed to write.
-3. Drink a cup of coffee or sip on your tea, if that is what you prefer.
+ 1. If `matplotlib` causes problems, you may need to set permissions in `/Library/Frameworks` so that you are allowed to write.
+3. Install scikit-image with `pip install -U scikit-image`.
 4. _Optional_ intalling `nmap`, this is used only for scanner control.
  1. Instructions for the program itself are found [here](https://nmap.org/book/inst-macosx.html)
  2. Install the python-module `sudo pip install python-nmap` 
