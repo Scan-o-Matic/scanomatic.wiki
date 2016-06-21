@@ -39,9 +39,9 @@ The recommended way to install Scan-o-Matic is to run
 
 **If pip is installed**
 
-If `pip` is already installed on the system you can install all required packages with the following commands *(depending of your system, it might be possible to skip installing as `sudo`)*:
+If `pip` is already installed on the system you can install all required packages with the following command:
 
-    sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil
+    pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil
 
 
 **Problems with USB booted Ubuntu**
@@ -56,7 +56,7 @@ If using USB booted Ubuntu `pip` might not install all packages correctly (speci
 You may want to include `nmap` to give Scan-o-Matic the ability of searching for the power manager on the LAN. In that case you first have to install the program `nmap` and then its python bindings. On Ubuntu:
 
     sudo apt-get install nmap
-    sudo pip install nmap
+    pip install nmap
 
 ### Emailing
 
@@ -92,12 +92,12 @@ Scan-o-Matic attempts at producing human readable files, so feel free to look ar
 For following these instructions you must have `homebrew` ([how to install](http://brew.sh/)). You should have `easy_install` if you haven't messed around too much with your Mac some other rainy day.
 
 1. First install `pip`, the package manager for Python: `sudo easy_install pip`
-2. Use `pip` to install some of the python dependencies: `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
+2. Use `pip` to install some of the python dependencies: `pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
  1. If `matplotlib` causes problems, you may need to set permissions in `/Library/Frameworks` so that you are allowed to write.
 3. Install scikit-image with `pip install -U scikit-image`.
 4. _Optional_ intalling `nmap`, this is used only for scanner control.
  1. Instructions for the program itself are found [here](https://nmap.org/book/inst-macosx.html)
- 2. Install the python-module `sudo pip install python-nmap` 
+ 2. Install the python-module `pip install python-nmap` 
 5. For video compilations install `ffmpeg`: `brew install ffmpeg`
 6. Install the version of `scan-o-matic` you wish to have.
  1. Download to somewhere nice
