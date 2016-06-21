@@ -91,6 +91,8 @@ Scan-o-Matic attempts at producing human readable files, so feel free to look ar
 
 For following these instructions you must have `homebrew` ([how to install](http://brew.sh/)). You should have `easy_install` if you haven't messed around too much with your Mac some other rainy day.
 
+_If you run into problems with `pip` you might consider updating `python` with `brew install python`_
+
 1. First install `pip`, the package manager for Python: `sudo easy_install pip`
 2. Use `pip` to install some of the python dependencies: `pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
  1. If `matplotlib` causes problems, you may need to set permissions in `/Library/Frameworks` so that you are allowed to write.
