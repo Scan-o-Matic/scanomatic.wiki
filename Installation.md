@@ -89,7 +89,7 @@ Scan-o-Matic attempts at producing human readable files, so feel free to look ar
 
 # Installing on Mac
 
-For following these instructions you must have `homebrew` and `easy_install` installed.
+For following these instructions you must have `homebrew` ([how to install](http://brew.sh/)). You should have `easy_install` if you haven't messed around too much with your Mac some other rainy day.
 
 1. First install `pip`, the package manager for Python: `sudo easy_install pip`
 2. Use `pip` to install some of the python dependencies: `sudo pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh uuid setproctitle psutil`.
