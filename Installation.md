@@ -123,3 +123,7 @@ There's ample information on the Internet on the particulars of installing the v
 * Alt 1: Get the needed compiled binaries for the dependencies from [Christophe Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 * Alt 2: Use [Anaconda](https://www.continuum.io/downloads)
 * Alt 3: Use [WinPython](https://winpython.github.io/)
+
+# Other programs
+
+Should you be interested in the films that Scan-o-Matic can produce, we recommend that you install (if you haven't already) [VLC](https://www.videolan.org/). There's seriously no alternative when it comes to watching films anyway. It is surprising you haven't already got it. So be kind to yourself and go get it. It is free & open source.
