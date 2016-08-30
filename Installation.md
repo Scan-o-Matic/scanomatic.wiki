@@ -108,23 +108,7 @@ _If you run into problems with `pip` you might consider updating `python` with `
 
 # Installing on Windows
 
-Our first recommendation is: "don't", at least not yet.
-
-The best alternative is to consider a dedicated Linux server. Especially if you plan to setup a scanning-computer, you already have one. In this case you don't need to install Scan-o-Matic on your windows computer. All you have to do is navigate to the 5000-port of said Linux server in your web-browser.
-
-The second best option which is yet to be tested by us is to wait for the Windows 10 update rolling out during summer 2016 that will empower Windows with a fully fledged Linux compatible command-line shell. Then, it should be easy to follow the instructions on how to install Scan-o-Matic for Linux.
-
-The third best alternative is to buy an USB-stick (we would recommend at least 16GB) and install Ubuntu on it. That way you can boot into Linux and use Scan-o-Matic natively without any issues and keep your Windows installation intact.
-
-If you have refused update to Windows 10 or can't wait the following alternatives should get the analysis aspect of Scan-o-Matic up and running on your Windows computer.
-
-There's ample information on the Internet on the particulars of installing the various dependencies. Feel free to expand the relevant parts here, should there be a need.
-
-* Alt 1: Get the needed compiled binaries for the dependencies from [Christophe Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
-* Alt 2: Use [Anaconda](https://www.continuum.io/downloads)
-* Alt 3: Use [WinPython](https://winpython.github.io/)
-
-## Windows 10 Installation using Anaconda instructions
+## Windows 10 Installation using Anaconda
 
 Download the correct version of [Anaconda](https://www.continuum.io/downloads), it should be for Python 2.7.X.
 
@@ -143,6 +127,35 @@ Looking through the output it should say where it did copy the scripts. This sho
 First run `python scan-o-matic_server` in the first terminal.
 
 Then run `python scan-o-matic`.
+
+## Windows 10 bash
+
+*We have yet to test this but it has the potential of being the best method in the future*
+
+Ensure you are running the correct Windows 10 Build and if not, that you and your computer is compatible with Windows Bash:
+
+[https://msdn.microsoft.com/en-us/commandline/wsl/install_guide](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
+
+Once you have you have bash installed, simply follow the Linux instructions.
+
+## Other Windows installations
+
+If you have refused update to Windows 10 and the Anaconda method doesn't work, then it is a matter of installing all the dependencies yourself. But seriously, you shouldn't run old Windows versions.
+
+There's ample information on the Internet on the particulars of installing the various dependencies. Feel free to expand the relevant parts here, should there be a need.
+
+* Alt 1: Get the needed compiled binaries for the dependencies from [Christophe Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+* Alt 2: Use [WinPython](https://winpython.github.io/)
+
+# Using Scan-o-Matic as a server (no local install)
+
+The best alternative all around is to consider a dedicated Linux scan-o-matic server. 
+If you plan to setup a scanning-computer, you actually already have one. 
+In this case you don't need to install Scan-o-Matic on your other computers.
+All you have to do is navigate to the 5000-port of said Linux server in your web-browser.
+
+**A NOTE ON SECURITY: This implies that computers running scan-o-matic must be behind firewalls,
+else anyone on the net can access and manipulate your data**
 
 # Other programs
 
