@@ -124,7 +124,7 @@ There's ample information on the Internet on the particulars of installing the v
 * Alt 2: Use [Anaconda](https://www.continuum.io/downloads)
 * Alt 3: Use [WinPython](https://winpython.github.io/)
 
-## Tentative Windows 10 Anaconda instructions
+## Windows 10 Installation using Anaconda instructions
 
 Download the correct version of [Anaconda](https://www.continuum.io/downloads), it should be for Python 2.7.X.
 
@@ -137,6 +137,12 @@ Open the Anaconda prompt (type 'Anaconda' on the start menu thingie).
 Go to where the `scanomatic` repository or release has been downloaded inside this prompt.
 
 Type `python setup.py install --user`
+
+Looking through the output it should say where it did copy the scripts. This should be somewhere like `C:\Users\Username\AppData\Roaming\Python\scripts` replacing `Username` with your user name. Because these are not in the path, you will manually have to launch it in two steps from this folder (you will need two terminals).
+
+First run `python scan-o-matic_server` in the first terminal.
+
+Then run `python scan-o-matic`.
 
 # Other programs
 
