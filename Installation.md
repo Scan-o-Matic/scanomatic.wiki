@@ -124,6 +124,20 @@ There's ample information on the Internet on the particulars of installing the v
 * Alt 2: Use [Anaconda](https://www.continuum.io/downloads)
 * Alt 3: Use [WinPython](https://winpython.github.io/)
 
+## Tentative Windows 10 Anaconda instructions
+
+Download the correct version of [Anaconda](https://www.continuum.io/downloads), it should be for Python 2.7.X.
+
+Install `setproctitle` if it doesn't exist (You can check this in IPython that shipped with Anaconda by typing `import setproctitle` by doing the following (May become outdated in which case you need to used `anaconda search -t conda setproctitle` to find a suitable version and then `anaconda show [package name]` to get install instructions like the one below):
+
+`conda install --channel https://conda.anaconda.org/conda-forge setproctitle`
+
+Open the Anaconda prompt (type 'Anaconda' on the start menu thingie).
+
+Go to where the `scanomatic` repository or release has been downloaded inside this prompt.
+
+Type `python setup.py install --user`
+
 # Other programs
 
 Should you be interested in the films that Scan-o-Matic can produce, we recommend that you install (if you haven't already) [VLC](https://www.videolan.org/). There's seriously no alternative when it comes to watching films anyway. It is surprising you haven't already got it. So be kind to yourself and go get it. It is free & open source.
