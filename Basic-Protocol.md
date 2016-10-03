@@ -9,6 +9,7 @@ Once it is setup, it can be used over and over indefinitely so name the fixture 
 
 # (1) Experimental design
 
+## Normalisation strain
 
 # (2) Preparation of media
 
@@ -36,6 +37,17 @@ __WORK STERILE BY FLAME (you may also need it for step 5 below)__
 * __Ensure that the plates don't have a wet surface__
 * Each source colony should only be pinned from a maximum of __ times.
 * If you are pinning to start an experiment, don't pin more than 4 plates at a time, else you will have substantial difference in time between pinning and first image between the plates.
+* If scaling up a plate from lower to higher number of colonies per plate, you should never start an experiment with a scaled up plate. You must allow for one iteration of pre-culture so that the pinning to the experimental plate is done with one single pinning pad (e.g. 1536 to 1536). __This implies that when using the 3:1 or other interleaving of control-surface pinning you should also allow for a pre-culture iteration before going to experiment__
+* Pre-cultures should be done on defined media.
+
+## Lawn to control surface
+
+1. Inoculate 5mL of YNB or other defined media over night with normalisation strain (see (1) Experimental Design for discussion about suitable strain).
+2. Pour inoculate onto YNB or other defined media plate and rake it carefully to cover the entire plate.
+3. Put parafilm around plate and let grow for 1-2 days until sufficient amount of cells appear.
+4. Pin using the target pinning format of the normalisation reference. Typically, this implies 384-format of references then to be used on 1536 experimental plates. You can use the same lawn to produce several 384-format plates, but in that case switch offset in pinning between the plates.
+5. Allow for 384 plates to grow for 1-2 days.
+6. Normalisation plates are now ready to use. __PLEASE NOTE THAT THEY SHOULD BE STORED ONLY A LIMITED TIME BECAUSE IT IS CRUCIAL THAT THEY SHARE SIMILAR HISTORY AS THE EXPERIMENTAL COLONIES OR ELSE THERE'S A SUBSTANTIAL RISK THAT THEY WILL WORK POORLY AS NORMALISATION__
 
 ## Wet to Solid pinning
 
