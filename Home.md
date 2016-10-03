@@ -13,15 +13,13 @@ If you are considering setting up Scan-o-matic at your lab, we would be very hap
 
 Scan-o-Matic is intended to be really easy to use in the lab.
 
-First thing you should do before starting your first experiment is to [[setup a fixture|Fixtures]]. Once it is setup, it can be used over and over indefinitely so name the fixture wisely, e.g. _Scanner 1_, and write that name on the fixture too to avoid mix-ups in the future.
-
-With the fixture done all you need to do is to [[start the experiment|Experiment]]. This will not only run the experiment for you, but automatically run through all of the analysis too.
-
-With the resulting phenotypes you then should do some [[quality control|QC]] followed by [[spatial bias normalisation|Normalisation]].
-
-That's about it when it comes to basic use!
+[[Please have a look at our best-practices/basic protocol document|Basic-Protocol]]
 
 # Information while using Scan-o-Matic
+
+## Troubleshooting
+
+## Quality control and export
 
 * [[Strain information meta-data specifications|Strain-meta-data-importable-formats]]
 * [[Quality Control troubleshooting|Quality-Control:-Trouble-shooting]]
