@@ -2,7 +2,7 @@ This is the best practice default way of performing a Scan-o-matic experiment.
 
 _The document is currently being written and may undergo major revisions_
 
-# (0) Preparing Scan-o-matic first time
+# (0) Preparing Scan-o-matic for the first time
 
 First thing you should do before starting your first experiment in a scanner is to [[setup a fixture|Fixtures]].
 Once it is setup, it can be used over and over indefinitely so name the fixture wisely, e.g. _Scanner 1_, and write that name on the fixture too to avoid mix-ups in the future.
