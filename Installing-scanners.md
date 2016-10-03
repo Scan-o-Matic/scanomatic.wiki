@@ -142,6 +142,49 @@ And in the case of the Epson V800, which has the name `GT-X980` you would need t
 
     if (e2_model(s, "GT-X800") || e2_model(s, "GT-X900") || e2_model(s, "GT-X980")) {
 
+### Compiling your own version of SANE.
+
+__Note that this is really hard and you shouldn't have to. There's a great risk that you'll make SANE incompatible with itself and will need to reinstall everything...__
+
+First we need libusb to be installed
+
+    sudo apt-get install libusb-dev
+
+Then you need to get the latest versions of epson2-backend SANE drivers (if full area
+support isn't yet implemented, you may have a new scanner,
+you have a version that you can download and build. 
+
+    git clone git://git.debian.org/sane/sane-backends.git SANE
+    cd SANE
+
+The following explains the hack that added the secondary TPU-mode for the epson V7000.
+The original diff of the changes that were applied, note that line number may not
+coincide anymore, upper lines are the goood ones. 
+
+__IF YOU GIVE INSTRUCTIONS THAT YOUR SCANNER CAN'T HANDLE, IT CAN DESTROY THE SCANNER.
+YOU ARE RESPONSIBLE FOR ENSURING THAT THE CHANGES ARE SOUND__
+
+    epson2-ops.c:
+    673c673
+    <         if (e2_model(s, "GT-X800") || e2_model(s, "GT-X900")) {
+    ---
+    >         if (e2_model(s, "GT-X800")) {
+    1223c1223
+    <     if (s->lcount < 3 && (e2_model(s, "GT-X800") || e2_model(s, "GT-X900"))) {
+    ---
+    >     if (s->lcount < 3 && e2_model(s, "GT-X800")) { 
+
+Just go to the folder you extracted the files in and:
+
+    sudo ./configure
+    sudo make
+    sudo make install
+
+Afterwards run:
+
+    scanimage -V
+
+The output should look something like `scanimage (sane-backends) 1.0.25git; backend version 1.0.25` and for things to work, both version numbers must be identical. If they don't [this post](https://askubuntu.com/questions/203560/building-sane-from-git-source-produce-backend-missmatch-on-12-04-even-if-built-l) may help.
 
 ## Configuring Scan-o-Matic
 
