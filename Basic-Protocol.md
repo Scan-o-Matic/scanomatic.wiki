@@ -15,10 +15,27 @@ Once it is setup, it can be used over and over indefinitely so name the fixture 
 
 ## Sterile filter
 
+Typically 10x - 40x stock solutions of the defined media components are made so that they
+can be mixed into a 2x concentration stock mix to which a 2x concentration stressor/specific environment
+solution can be added.
+
+### 20x - 40x Glucose
+
+### 10x CSM
+
+1. In milliPour H2O, add 10x the CSM nutrient powder and a clean magnet.
+2. Put on stirrer until dissolved. Content may be heated to 40 °C to ease dissolving.
+3. Working sterile, suction filter the mixture into an autoclaved bottle using X μM filter.
 
 ## Casting of plates
 
 If you have a plate pourer robot it is highly recommended that you use it.
+
+After cast, let dry in room temperature until the surface is no longer visibly wet.
+Plates can be used after that, but can also be stored in fridge for a couple of days.
+
+How well they store will of course depend on the exact composition of the plate in question
+so you must take stability of your compounds into account.
 
 ### Plate pouring robot
 
