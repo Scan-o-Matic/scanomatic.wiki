@@ -131,13 +131,16 @@ First run `python scan-o-matic_server` in the first terminal.
 
 Then run `python scan-o-matic`.
 
-## Windows 10 bash
+## Windows 10 "Bash on Ubuntu on Window"
+
+These instructions assume basic knowledge of Bash. Running the program doesn't however.
 
 Ensure you are running the correct Windows 10 Build and if not, that you and your computer is compatible with Windows Bash:
 
 [https://msdn.microsoft.com/en-us/commandline/wsl/install_guide](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 
 Get a copy of scan-o-matic (explained elsewhere) and download it to your Bash on Ubuntu on Windows-home.
+At present some features needed for easy-of-use has yet to be included in the master branch of the scan-o-matic code so we recommend that you clone scan-o-matic using git and install the win10 branch in the code repo.
 
 Installing dependencies in bash:
 
