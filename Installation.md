@@ -109,7 +109,7 @@ _If you run into problems with `pip` you might consider updating `python` with `
 
 # Installing on Windows
 
-If possible for you we definitely recommend using the Windows 10 Bash installation method!
+We definitely recommend using the Windows 10 Bash installation method!
 
 ## Windows 10 Installation using Anaconda
 
