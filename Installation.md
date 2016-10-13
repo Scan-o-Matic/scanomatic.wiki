@@ -139,17 +139,31 @@ Ensure you are running the correct Windows 10 Build and if not, that you and you
 
 [https://msdn.microsoft.com/en-us/commandline/wsl/install_guide](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 
-Get a copy of scan-o-matic (explained elsewhere) and download it to your Bash on Ubuntu on Windows-home.
-At present some features needed for easy-of-use has yet to be included in the master branch of the scan-o-matic code so we recommend that you clone scan-o-matic using git and install the win10 branch in the code repo.
-
-Installing dependencies in bash:
+Before we start, make sure your system is updated:
 
     sudo apt-get update
     sudo apt-get upgrade
+
+
+Get a copy of scan-o-matic (explained elsewhere) and download it to your Bash on Ubuntu on Windows-home.
+At present some features needed for easy-of-use has yet to be included in the master branch of the scan-o-matic code so we recommend that you clone scan-o-matic using git and install the win10 branch in the code repo.
+
+If you don't have git (skip if you have version of Scan-o-matic downloaded that you want to install):
+
+    sudo apt-get install git
+
+Clone and change to win10 branch (skip if you have version of Scan-o-matic downloaded that you want to install):
+
+    git clone https://github.com/local-minimum/scanomatic.git
+    cd scanomatic
+    git checkout win10
+
+Installing dependencies in bash:
+
     sudo apt-get install python-numpy python-scipy python-matplotlib python-pandas python-skimage python-flask python-pip python-requests python-xlrd python-psutil
     sudo pip install enum34 pillow odfpy sh uuid setproctitle
 
-Now change directory to your downloaded scan-o-matic and run:
+Now change directory to your downloaded scan-o-matic (if you used the git instructions, you are in the right place) and run:
 
     python setup.py install --user
 
