@@ -109,6 +109,8 @@ _If you run into problems with `pip` you might consider updating `python` with `
 
 # Installing on Windows
 
+If possible for you we definitely recommend using the Windows 10 Bash installation method!
+
 ## Windows 10 Installation using Anaconda
 
 Download the correct version of [Anaconda](https://www.continuum.io/downloads), it should be for Python 2.7.X.
@@ -131,13 +133,26 @@ Then run `python scan-o-matic`.
 
 ## Windows 10 bash
 
-*We have yet to test this but it has the potential of being the best method in the future*
-
 Ensure you are running the correct Windows 10 Build and if not, that you and your computer is compatible with Windows Bash:
 
 [https://msdn.microsoft.com/en-us/commandline/wsl/install_guide](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 
-Once you have you have bash installed, simply follow the Linux instructions.
+Get a copy of scan-o-matic (explained elsewhere) and download it to your Bash on Ubuntu on Windows-home.
+
+Installing dependencies in bash:
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install python-numpy python-scipy python-matplotlib python-pandas python-skimage python-flask python-pip python-requests python-xlrd python-psutil
+    sudo pip install enum34 pillow odfpy sh uuid setproctitle
+
+Now change directory to your downloaded scan-o-matic and run:
+
+    python setup.py install --user
+
+Once you have you have this installed, the program should be able to launch with entering scan-o-matic in bash. If nothing at all happens, check the linux-instructions for how to change your $PATH. If something happens, but it looks like code is output and it crashes, you probably missed a dependency for some reason. Let us know if we missed something.
+
+If it seems to be running but the web-browser isn't launched, open a web-browser and type in `localhost:5000` as address. 
 
 ## Other Windows installations
 
