@@ -1,5 +1,7 @@
 This page illustrates how to do a manual re-gridding in the rare case that the grid was misplaced.
 
+**This can now be performed from the analysis interface**
+
 _Make sure you have not updated the fixture in the compilation step between the compilation files and the folder containing the analysis with the misplaced grids! In that case you need to rerun analysis first, before you can safely re-grid_
 
 Manual re-gridding is triggered by passing gridding offsets (`model.grid_model.gridding_offsets`), while grid detection is invoked if this field is empty (`model.grid_model.gridding_offsets = None`, which is default). We'll get to this further down. 
