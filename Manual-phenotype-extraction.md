@@ -23,10 +23,31 @@ The relevant levels are: `PhenotypeDataType.Trusted` (Default), `PhenotypeDataTy
 
 Third, remove previous phenotypes and extract new ones from the data object (nothing happens in the directory):
 
-    P.wipe_extracted_phenotypes()
-    P.extract_phenotypes()
+    P.wipe_extracted_phenotypes()  # Optional in most scenarios
+    P.extract_phenotypes()  # Before doing this see right below here for options
 
 This takes a little while (5-10 minutes on most computers).
+
+If you want to retain previous QC-work while extracting phenotypes you can modify the extraction:
+
+    P.extract_phenotypes(keep_filter=True)
+
+If you want to invoke specific type of smoothing or just redo it for some reason:
+
+   P.extract_phenotypes(smoothing=phenotyper.Smoothing.PolynomialWeightedMulti)
+
+This will (re)do a weighted multi-polynomial smoothing.
+
+Options are:
+
+* `Smoothing.Keep` to not redo smoothing if any exists or use default smoothing if non exists.
+* **DEFAULT** `Smoothing.MedianGauss` for median kernel filter followed by Gaussian smoothing.
+* `Smoothing.Polynomial` for median kernel filter followed by one polynomial smoothing
+* `Smoothing.PolynomialWeightedMulti` for median kernel filter followed by weighted multiple polynomial estimates true. value
+
+For the two polynomial smoothings, non-default parameters can be set by supplying a dictionary to `smoothing_coeffs={}`. You shouldn't do that though so you'll have to read the code to figure out how if you really intend to do this.
+
+These can be combined with keeping the filter or not.
 
 Finally it is time to save the data, in this example we'll overwrite the present by saying that the target directory is `.`, but it could easily be changed to something else if you wish to keep both versions.
 
