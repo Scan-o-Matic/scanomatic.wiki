@@ -5,8 +5,8 @@ First navigate to the analysis folder of interest and start `ipython`.
 
 Second import the dependencies needed:
 
-    from scanomatic.data_processing.growth_phenotypes import PhenotypeDataType
     from scanomatic.data_processing import phenotyper
+
 (in old versions of Scan-o-Matic data_processing might be named dataProcessing)
 
 Second, load the previous state of the analysis and feature extraction: 
@@ -15,7 +15,7 @@ Second, load the previous state of the analysis and feature extraction:
 
 Then, if you intend to obtain phenotypes in development or even experimental phenotypes you need to set the inclusion level:
 
-    P.set_phenotype_inclusion_level(PhenotypeDataType.UnderDevelopment)
+    P.set_phenotype_inclusion_level(phenotyper.PhenotypeDataType.UnderDevelopment)
 
 **BUT YOU REALLY SHOULDN'T**
 
