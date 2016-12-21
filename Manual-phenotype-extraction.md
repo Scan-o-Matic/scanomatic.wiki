@@ -149,3 +149,18 @@ If you want access to an individual normalized phenotype you do:
     P.get_phenotype(phenotyper.Phenotypes.GenerationTime, normalized=True)
 
 See above on getting specific results.
+
+## BioScreen C data
+
+You can use BioScreen C data. This has not fully been validated, so again __it is fully your responsibility to ensure data is processed and analysed correctly__.
+
+To get a `Phenotyper`-object to be used like the rest of the page's instructions you simply do:
+
+    from scanomatic.util import bioscreen
+    P = bioscreen.load("somefile.csv")
+
+If you need another type of preprocessing of the data than the default Precog 2016 _Saccharomyces cereviae_, you can use any of the `bioscreen.Preprocessing` values like e.g.
+
+    P = bioscreen.load("somefile.csv", preprocess=bioscreen.Preprocessing.AsLoaded)
+
+which will retain the values as they were in the data-file.
