@@ -34,7 +34,7 @@ If you want to retain previous QC-work while extracting phenotypes you can modif
 
 If you want to invoke specific type of smoothing or just redo it for some reason:
 
-   P.extract_phenotypes(smoothing=phenotyper.Smoothing.PolynomialWeightedMulti)
+    P.extract_phenotypes(smoothing=phenotyper.Smoothing.PolynomialWeightedMulti)
 
 This will (re)do a weighted multi-polynomial smoothing.
 
@@ -47,7 +47,7 @@ Options are:
 
 For the two polynomial smoothings, non-default parameters can be set by supplying a dictionary to `smoothing_coeffs={}`. You shouldn't do that though so you'll have to read the code to figure out how if you really intend to do this.
 
-These can be combined with keeping the filter or not.
+__This can be combined with keeping the filter or not.__
 
 Finally it is time to save the data, in this example we'll overwrite the present by saying that the target directory is `.`, but it could easily be changed to something else if you wish to keep both versions.
 
