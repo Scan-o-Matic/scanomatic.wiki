@@ -13,6 +13,7 @@ Add yours too if it is missing!
 * [[Installition of release version|Installation-release]]
 * [[Installing old version of Scan-o-Matic (e.g. for Quality Control tasks)|Installation-old]]
 * [[Installing scanners|Installing-scanners]]
+* [[Installation Q&A|Installation-Questions-&-Answers]]
 
 # Getting started
 
