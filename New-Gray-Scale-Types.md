@@ -28,4 +28,12 @@ targets = [0, 2, 4, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50, 54, 58, 62, 6
 6. `min_width` should be lower than `width` and allows for slight rotations of the grayscale at the cost of some precision. You should not allow it much smaller than 30. Our suggestion is keeping the same ratio as above (30 / 55) but if you get a lower value than 30, bias it towards 30.
 7. `lower_than_half_width` and `higher_than_half_width` help localizing the grayscale and could probably be left as is. If robustness of grayscale detection seems low, consider changing them first maintianing their ratio to the total length of the grayscale (23 * 28.3 above). If this doesn't work, you would be recommended to attempt understanding the relevant part of the code or simply experiment around.
 
- 
+ ## The length of the grayscale
+
+[[https://github.com/local-minimum/scanomatic/blob/master/doc/images/SoM_GS_length.png|alt=GrayscaleLength]]
+
+The red marks the length of the grayscale.
+
+**A note about the above image**
+
+Care should be taken to avoid that the grayscale curves up/bends like in the image above. However for minor such issues, the detection will manage to compensate.
