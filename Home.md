@@ -5,6 +5,7 @@ If you are considering setting up Scan-o-matic at your lab, we would be very hap
 ## Some studies using Scan-o-Matic
 Add yours too if it is missing!
 
+* [_Powerful decomposition of complex traits in a diploid model_](http://www.nature.com/articles/ncomms13311), Nature Communications, 2016
 * [_Predicting quantitative traits from genome and phenome with near perfect accuracy_](http://www.nature.com/ncomms/2016/160510/ncomms11512/abs/ncomms11512.html), Nature Communications, 2016
 
 # Setting up Scan-o-Matic
