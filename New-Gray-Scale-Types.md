@@ -39,3 +39,7 @@ The red marks the length of the grayscale.
 **A note about the above image**
 
 Care should be taken to avoid that the grayscale curves up/bends like in the image above. However for minor such issues, the detection will manage to compensate.
+
+## Please send us your settings
+
+If you've successfully made a grayscale configuration and you are happy with how it performs, please consider opening an issue on the repository about including your settings.
