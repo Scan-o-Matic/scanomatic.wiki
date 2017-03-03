@@ -24,6 +24,12 @@ Here follows a design specification for the fixtures we use:
 
 _If the image-link is broken, please contact the authors about getting a copy._
 
+## Putting markers on the fixture
+
+Place three markers. One in the cross between the plates and one on each side of the grayscale are. The further apart these to latter are, the better but the must be well inside the image. If they are close the the image border, errors can occur if placement of fixture in scanner isn't done with care.
+
+Make sure the markers are correctly rotated. The program's fidelity in detecting them decreases if rotated.
+
 # Using the UI
 
 ## Creating a new fixture
