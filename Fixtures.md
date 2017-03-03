@@ -20,9 +20,7 @@ We order our grayscales from Silverfast, make sure they are 35mm transparent sca
 
 Here follows a design specification for the fixtures we use:
 
-![Fixture specification](http://130.241.156.20/fixture_construction_plan.png)
-
-_If the image-link is broken, please contact the authors about getting a copy._
+[[https://github.com/local-minimum/scanomatic/blob/master/doc/images/fixture_construction_plan.png|alt=Plan]]
 
 ## Putting markers on the fixture
 
