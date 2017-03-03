@@ -20,6 +20,8 @@ sections = 23
 targets = [0, 2, 4, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50, 54, 58, 62, 66, 70, 74, 78, 82]
 ```
 
+Start by giving the section a new unique name. Use only upper and lower case ascii letters and numbers.
+
 1. Make sure only one of all grayscales is set to default.
 2. Measure the exact width in terms of pixels and update `width` setting.
 3. Count the number of segments, starting with the fully transparent going up to the last smaller non-segment and update `section`. _Image to be included_
