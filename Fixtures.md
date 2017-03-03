@@ -30,6 +30,11 @@ Place three markers. One in the cross between the plates and one on each side of
 
 Make sure the markers are correctly rotated. The program's fidelity in detecting them decreases if rotated.
 
+Avoid rotating like this:
+
+[[https://github.com/local-minimum/scanomatic/blob/master/doc/images/SoM_positioning_rotated.png|alt=Rotated]]
+
+
 # Using the UI
 
 ## Creating a new fixture
