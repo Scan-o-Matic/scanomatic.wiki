@@ -16,6 +16,10 @@ Using a over-head sheet or similarly transparent print target, print the orienta
 
 We order our grayscales from Silverfast, make sure they are 35mm transparent scanner calibration targets.
 
+Because this is the only available grayscale that comes preconfigured with Scan-o-Matic, we recommend you consider it. 
+
+If you wish to use another, please carefully read about [[adding new grayscale types|New-Gray-Scale-Types]] first.
+
 ## Custom cut acrylic glass fixture
 
 Here follows a design specification for the fixtures we use:
