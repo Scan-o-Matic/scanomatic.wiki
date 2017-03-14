@@ -1,5 +1,7 @@
 # Downloading old versions
 
+*2017-02-14: Finally the new QC-interface ships with the latest release. This means the old QC is considered not longer supported and should not be used. The new QC is able to port forward many older versions of projects with QC intact too so please join us in using the current version.*
+
 *2016-06-20: We are soon ready to show an early-alpha version of the new QC-interface that will ship with the
 current version of Scan-o-Matic, so consider waiting if it is not time critical to get the QC done. Of course, if you run on linux there's no problem installing the deprecated version of QC, it has the basic features of the new one.*
 
