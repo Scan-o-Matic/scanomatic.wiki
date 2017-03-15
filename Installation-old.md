@@ -8,7 +8,7 @@ current version of Scan-o-Matic, so consider waiting if it is not time critical 
 *Older versions are extremely hard to get working on OS/X and should therefor only be considered compatible with Linux*
 
 
-[Version of Scan-o-Matic that handles Quality Control](http://http://precog.lundberg.gu.se/SoM/SoM_old_fixed_dual_install.tar.gz)
+[Version of Scan-o-Matic that handles Quality Control](http://precog.lundberg.gu.se/SoM/SoM_old_fixed_dual_install.tar.gz)
 
 # Installing
 
