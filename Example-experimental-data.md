@@ -3,8 +3,8 @@
 The data is available as individual and browsable files as well as a compressed folder.
 Look at the included `README.md` for information on the contents.
 
- * [Compressed data](http://130.241.156.20/SoMSuppData.tar.gz)
- * [Browse the contents](http://130.241.156.20/SoMSuppData)
+ * [Compressed data](http://precog.lundberg.gu.se/SoM/SoMSuppData.tar.gz)
+ * [Browse the contents](http://precog.lundberg.gu.se/SoM/SoMSuppData)
 
 _**NOTE TO REVIEWER:** Though we have no intentions of using the logs on the server that hosts the data to monitor who access it, it should be stated that we will have this ability. If this is a concern for you, we recommend using a proxy (a person or server) to access the data._
 
