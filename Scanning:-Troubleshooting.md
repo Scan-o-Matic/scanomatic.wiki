@@ -6,7 +6,7 @@ It may also be that the router needs a reboot.
 1) Check that you can reach the router in your web browser. Typically the address is 192.168.1.1, your admin should know if it is something else.
  * Are cables connected ;)
  * Do a reboot
-2) Check that you can reach the power manager and toggle power from there.
+2) Check that you can reach the power manager and toggle power from there. As of `v1.5.6` you can do this from the maintenance page in the Scan-o-matic UI.
  * This may be because the power manager's surge protection has been triggered previously by some disturbance on the electric grid such as thunderstorms. The power manager has a reset button. Press it.
  * You may need to reboot the router.
  * If you can toggle power but scan-o-matic can't you may need restarting scan-o-matic. Why not just restart computer all over.
