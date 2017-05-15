@@ -20,7 +20,7 @@ _(For installation on Mac and Windows look further down)_
 
 The first step is to download a [scanomatic release](https://github.com/local-minimum/scanomatic/releases)
 
-Then `cd` into the unpacked/cloned directory of Scan-o-Matic.
+Then `cd` into the unpacked directory of Scan-o-Matic.
 
 The recommended way to install Scan-o-Matic is to run
 
@@ -146,17 +146,6 @@ Before we start, make sure your system is updated:
 
 
 Get a copy of scan-o-matic (explained elsewhere) and download it to your Bash on Ubuntu on Windows-home.
-At present some features needed for easy-of-use has yet to be included in the master branch of the scan-o-matic code so we recommend that you clone scan-o-matic using git and install the win10 branch in the code repo.
-
-If you don't have git (skip if you have version of Scan-o-matic downloaded that you want to install):
-
-    sudo apt-get install git
-
-Clone and change to win10 branch (skip if you have version of Scan-o-matic downloaded that you want to install):
-
-    git clone https://github.com/local-minimum/scanomatic.git
-    cd scanomatic
-    git checkout win10
 
 Installing dependencies in bash:
 
