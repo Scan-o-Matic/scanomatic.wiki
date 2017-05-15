@@ -39,9 +39,9 @@ The recommended way to install Scan-o-Matic is to run
 
 **When pip is installed**
 
-If `pip` is already installed on the system you can install all required packages with the following command:
+If `pip` is already installed on the system, from within the `scanomatic` folder:
 
-    pip install numpy scipy pandas matplotlib requests xlrd flask enum34 pillow odfpy sh scikit-image uuid setproctitle psutil
+    pip install numpy -r requirements.txt
 
 
 **Problems with USB booted Ubuntu**
