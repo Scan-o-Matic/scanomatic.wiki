@@ -10,7 +10,7 @@ Add yours too if it is missing!
 
 # Setting up Scan-o-Matic
 
-* [[Installation of current version|Installation]]
+* [[Installation|Installation]]
 * [[Installing scanners|Installing-scanners]]
 * [[Installation Q&A|Installation-Questions-&-Answers]]
 
