@@ -29,3 +29,6 @@ Scan-o-Matic is intended to be really easy to use in the lab.
 * [[Strain information meta-data specifications|Strain-meta-data-importable-formats]]
 * [[Quality Control troubleshooting|Quality-Control:-Trouble-shooting]]
 
+# Contributing to the development
+
+Please use the following [[workflow|Contributing-and-Development-Workflow]]
