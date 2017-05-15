@@ -1,4 +1,4 @@
-Everyone is more than welcome to report and/or help solve (issues)[https://github.com/local-minimum/scanomatic/issues].
+Everyone is more than welcome to report and/or help solve [issues](https://github.com/local-minimum/scanomatic/issues).
 
 # How to contribute code
 
