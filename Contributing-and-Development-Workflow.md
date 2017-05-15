@@ -28,6 +28,6 @@ The code should follow [this](https://github.com/airbnb/javascript) standard wit
 
 `tox` performs the testing of python code and tests should be written with `pytest`.
 
-## JavaScrip
+## JavaScript
 
 Testing is run by `jasmine`.
