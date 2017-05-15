@@ -1,6 +1,6 @@
 Everyone is more than welcome to report and/or help solve [issues](https://github.com/local-minimum/scanomatic/issues).
 
-# How to contribute code
+# Condensed description
 
 1. Fork the repository, or if you have write access make a branch in the repository for the feature you want to work on.
 2. Develop using small commits (not too much code in each, and preferably only one thing per commit)
@@ -11,3 +11,23 @@ Everyone is more than welcome to report and/or help solve [issues](https://githu
 4. Make a pull request against `local-minimum/scanomatic:master` as base.
 5. Await comments and attend to conflicts.
 6. When your branch is accepted. You can start over at step 1 on a new feature branch for the next issue.
+
+# Coding style / linting
+
+## Python
+
+The code should follow python PEP standards and will be tested against `pep8` and `pyflakes`.
+
+## JavaScript
+
+The code should follow [this](https://github.com/airbnb/javascript) standard with the exception of 4 spaces indentation rather than 2. The code is tested by `jshint`.
+
+# Testing
+
+## Python
+
+`tox` performs the testing of python code and tests should be written with `pytest`.
+
+## JavaScrip
+
+Testing is run by `jasmine`.
