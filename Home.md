@@ -11,7 +11,6 @@ Add yours too if it is missing!
 # Setting up Scan-o-Matic
 
 * [[Installation of current version|Installation]]
-* [[Installition of release version|Installation-release]]
 * [[Installing scanners|Installing-scanners]]
 * [[Installation Q&A|Installation-Questions-&-Answers]]
 
