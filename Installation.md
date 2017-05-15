@@ -18,7 +18,7 @@ Scan-o-Matic is written for python 2.7.x and will only run on such installations
 
 _(For installation on Mac and Windows look further down)_
 
-The first step is to clone or download a copy of the `master` branch of the scanomatic [repository](https://github.com/local-minimum/scanomatic)
+The first step is to download a [scanomatic release](https://github.com/local-minimum/scanomatic/releases)
 
 Then `cd` into the unpacked/cloned directory of Scan-o-Matic.
 
