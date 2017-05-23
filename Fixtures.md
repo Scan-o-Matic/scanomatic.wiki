@@ -6,6 +6,10 @@ For those interested, the files are stored at:
 
 # Creating the physical fixture
 
+This is the procedure to manufacture the fixture. Fixtures can also be ordered from the following distributors:
+
+ * [Phenomique](http://phenomique.com)
+
 ## Orientation markers
 
 Using a over-head sheet or similarly transparent print target, print the orientation marker. _It is important that they get the right size_:
