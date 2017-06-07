@@ -58,13 +58,13 @@ We'll add a new file by: `sudo gedit /lib/udev/rules.d/10-local.rules` and add t
 
 ##### Epson V800
 
-    SUBSYSTEMS=="usb", ATTRS{idVendor}=="04b4", ATTRS{idProduct}=="0151", GROUP="scanner2", MODE="0666"
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="04b8", ATTRS{idProduct}=="0151", GROUP="scanner2", MODE="0666"
 
 Note that `scanner2` is the name of the current user and should be updated to the user you are logged in as.
 
-#### (2.2b) Updating `40-libsane.rules`
+#### (2.2b) Updating `60-libsane.rules`
 
-`sudo gedit /lib/udev/rules.d/40-libsane.rules`
+`sudo gedit /lib/udev/rules.d/60-libsane.rules`
 
 Find the lines that say:
 
