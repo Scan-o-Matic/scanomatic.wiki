@@ -232,3 +232,7 @@ Carefully take a flat screw driver and bend loose the cover.
 Construct a suitable wedge (we used some paper and tape) and insert it as shown between the plastic outer part of the power button and the inner part of the button. _Make sure the wedge doesn't extend further up than the original button did._ The effect being that the power button according to the scanner is always pushed in.
 
 Afterwards put the lid back on, screw tight the four screws and attach the plastic covers. Place the top part of the scanner in its appropriate position and then connect the scanner again to power etc.
+
+OR
+
+echo "-1" > $(find /sys/devices/pci0000\:00/ -name manufacturer | xargs grep -l Epson | sed -e 's/manufacturer//g')/power/autosuspend_delay_ms
