@@ -233,6 +233,8 @@ Construct a suitable wedge (we used some paper and tape) and insert it as shown 
 
 Afterwards put the lid back on, screw tight the four screws and attach the plastic covers. Place the top part of the scanner in its appropriate position and then connect the scanner again to power etc.
 
-OR
 
+The below should work, but did not in test:
 echo "-1" > $(find /sys/devices/pci0000\:00/ -name manufacturer | xargs grep -l Epson | sed -e 's/manufacturer//g')/power/autosuspend_delay_ms
+
+Instead polling the scanner with `scanimage -L` seems to give the wanted result.
