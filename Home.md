@@ -12,9 +12,10 @@ Add yours too if it is missing!
 
 # Setting up Scan-o-Matic
 
-* [[Installation|Installation]]
+Nowadays we ship images of Scan-o-Matic to Docker-Hub (link below). Search for how to install `docker` on your OS and follow those instructions as a first step.
+
+* [Image at docker-hub](https://hub.docker.com/r/phenomique/scanomatic/)
 * [[Installing scanners|Installing-scanners]]
-* [[Installation Q&A|Installation-Questions-&-Answers]]
 
 # Getting started
 
