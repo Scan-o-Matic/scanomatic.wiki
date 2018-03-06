@@ -10,6 +10,8 @@ Add yours too if it is missing!
 * [_Predicting quantitative traits from genome and phenome with near perfect accuracy_](http://www.nature.com/ncomms/2016/160510/ncomms11512/abs/ncomms11512.html), Nature Communications, 2016
 * [_Powerful decomposition of complex traits in a diploid model_](http://www.nature.com/articles/ncomms13311), Nature Communications, 2016
 
+Also in the dissertation [_Tracking microbial growth and evolution at high-throughput_](http://hdl.handle.net/2077/53352).
+
 # Setting up Scan-o-Matic
 
 Nowadays we ship images of Scan-o-Matic to Docker-Hub (link below). Search for how to install `docker` on your OS and follow those instructions as a first step.
