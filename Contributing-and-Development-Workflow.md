@@ -31,3 +31,6 @@ The code should follow [this](https://github.com/airbnb/javascript) standard wit
 ## JavaScript
 
 Testing is run by `jasmine`.
+
+
+We don't ensure support for IE, but code should be working on current versions of FireFox, Chrome and Edge. Preferably there's a good support on mobile. Check with [https://caniuse.com](https://caniuse.com)
