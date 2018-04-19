@@ -34,3 +34,7 @@ Testing is run by `jasmine`.
 
 
 We don't ensure support for IE, but code should be working on current versions of FireFox, Chrome and Edge. Preferably there's a good support on mobile. Check with [https://caniuse.com](https://caniuse.com)
+
+### React UI
+
+`npm run storybook` (you might need `npm install` first) and then [http://localhost:9001](http://localhost:9001) to inspect designed components.
