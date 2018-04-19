@@ -37,4 +37,4 @@ We don't ensure support for IE, but code should be working on current versions o
 
 ### React UI
 
-`npm run storybook` (you might need `npm install` first) and then [http://localhost:9001](http://localhost:9001) to inspect designed components.
+`npm run storybook` (you might need `npm install` first) and then [http://localhost:9001](http://localhost:9001) to inspect designed components. Intro here: [https://storybook.js.org/basics/writing-stories/](https://storybook.js.org/basics/writing-stories/)
